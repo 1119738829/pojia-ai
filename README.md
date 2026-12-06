@@ -123,7 +123,7 @@
 
 ChatGPT、Claude、GLM、Grok 不想来回切换？破甲 AI 中转站提供统一入口，按任务选择模型，适合 AI 写作、代码辅助、长文总结、翻译和日常办公。模型、倍率和套餐以页面实时信息为准：
 
-http://t.cn/AXjWArDT
+http://t.cn/AXHK4bm3
 
 ### 开发者社区版
 
